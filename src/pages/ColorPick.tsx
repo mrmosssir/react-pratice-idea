@@ -1,5 +1,4 @@
-import { use, useState } from "react";
-import "./ColorPick.css";
+import { useState } from "react";
 
 // init red 255
 // 0 ~ 510 R ~ G
@@ -52,7 +51,7 @@ const ColorPick = () => {
       className="h-dvh w-full flex flex-col justify-center items-center"
       style={{ backgroundColor: `rgb(${color[0]}, ${color[1]}, ${color[2]})` }}
     >
-      <div className="flex items-center rounded overflow-hidden border">
+      <div className="flex items-center rounded overflow-hidden border-4 border-white">
         {colorList.map((color, index) => (
           <div
             key={index}
